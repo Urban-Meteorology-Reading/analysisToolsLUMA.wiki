@@ -192,7 +192,9 @@ rawMicroData <- analysisToolsLUMA::getLUMAdata(instrument, level, startDate, end
 
 plotTimeSeries allow you to easily plot a time series of data of this form.
 
-### example 4 plot time series of microlite data.
+### Example 4: plot time series of microlite data.
+
+Easily make a time series of this data:
 
 ```r
 microlitePlot1 <- plotTimeSeries(rawMicroData)
@@ -218,3 +220,9 @@ rawMicroPlot <- analysisToolsLUMA::plotTimeSeries(rawMicroData, tickBreaks, date
 ```
 
 will give this and save it in man/plots directory. 
+
+## plotLUMAdata
+
+Getting and plotting the data can be done with one command, plotLUMAdata. For example, to get the plot above:
+
+ 
