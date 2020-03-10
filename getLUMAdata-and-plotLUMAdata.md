@@ -17,10 +17,10 @@ Extract data from files the RACC to R.
 Here we get IMU eddy covariance data. Note that this is the ECpack data as ECpack is specified as TRUE in instrument. For other instruments ECpack *doesn't* need to be included in instrument.
 
 ```r
-instrument <- list(id = 'LI7500A', site = 'IMU', ECpack = TRUE) #omit EC pack to plot non-ECpack data 
+instrument <- list(id = 'LI7500A', site = 'IMU', ECpack = TRUE) #define the id and site as it's listed on the metadata site. omit EC pack to plot non-ECpack data 
 level <- 1 # as an integer
-startDate <- as.Date('2020-01-01') 
-endDate <- as.Date('2020-02-27')
+startDate <- as.Date('2020-03-06') #start and end date must be class 'Date'
+endDate <- as.Date('2020-03-09')
 variables <- c('C_CO2', 'Q_E') 
 fileTimeRes = '30min' # for processed data the file time resolution must be manually defined as there's often several options.
 lOneLicorData <- analysisToolsLUMA::getLUMAdata(instrument, level, startDate, endDate, variables, fileTimeRes) 
@@ -31,6 +31,40 @@ This gives us a list. The list contains all the data and metadata, that can be u
 ```r
 lapply(lOneLicorData, head)
 ```
+```
+## $data
+##                  TIME     C_CO2_kg       Q_E
+## 1 2020-03-06 00:30:00 0.0005453699 13.327059
+## 2 2020-03-06 01:00:00 0.0005455576 12.021266
+## 3 2020-03-06 01:30:00 0.0005457265 10.278804
+## 4 2020-03-06 02:00:00 0.0005467439  9.497451
+## 5 2020-03-06 02:30:00 0.0005474362  9.080501
+## 6 2020-03-06 03:00:00 0.0005484081  9.928359
+## 
+## $metadata
+## $metadata$instrument
+## $metadata$instrument$id
+## [1] "LI7500A"
+## 
+## $metadata$instrument$site
+## [1] "IMU"
+## 
+## $metadata$instrument$ECpack
+## [1] TRUE
+## 
+## 
+## $metadata$level
+## [1] 1
+## 
+## $metadata$fileTimeRes
+## [1] "30min"
+## 
+## $metadata$units
+##   variables  units
+## 1  C_CO2_kg kg.m-3
+## 2       Q_E  W.m-2
+```
+
 ### Example 2: getting raw data
 
 Take the simple example of plotting one day of SWT metdata data from /storage/basic/micromet/Tier_raw/RAW/2020/London/SWT/MetData/02
@@ -52,8 +86,8 @@ To plot this we need to define several variables
 
 ```r
 instrument <- list(id = 'SWTWXSTATION', site = 'SWT') #define the id and site as it's listed on the metadata site
-level <- 'RAW' 
-startDate <- as.Date('2020-02-27') #start and end date must be class 'Date'
+level <- 'RAW' # as a character
+startDate <- as.Date('2020-02-27') 
 endDate <- as.Date('2020-02-27')
 variables <- c('Tair', 'RH', 'dir', 'WS') # these must also be consistent with the metadata system
 sep <- ',' #the separator for the file
@@ -155,3 +189,32 @@ rawMicroData <- analysisToolsLUMA::getLUMAdata(instrument, level, startDate, end
 ```
 
 ## plotTimeSeries
+
+plotTimeSeries allow you to easily plot a time series of data of this form.
+
+### example 4 plot time series of microlite data.
+
+```r
+microlitePlot1 <- plotTimeSeries(rawMicroData)
+```
+
+Which gives you this plot:
+
+There are many other args that you can personalise and save your plot with.
+
+```r
+tickBreaks <- '12 hours' 
+dateLabelFormat <- '%j %H:%M'
+title <- 'My microlite plot' # manually define title this time
+SAVEplot <- TRUE
+SAVEname <- 'MicrolitePlot2.png' # dont forget to add the device (.png)
+SAVEpath <- 'man/plots' # directory to save to
+SAVEsize <- c(h = 8, w = 5, unit = 'in') # vector for height, width and unit. 
+```
+
+```r
+rawMicroPlot <- analysisToolsLUMA::plotTimeSeries(rawMicroData, tickBreaks, dateLabelFormat, 
+                                                  title, SAVEplot, SAVEname, SAVEpath, SAVEsize)
+```
+
+will give this and save it in man/plots directory. 
