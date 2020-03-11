@@ -111,6 +111,8 @@ The output from `getLUMARegressionData` can be used to create nice comparison pl
 
 Which looks like this:
 
+![regressionPlot](https://github.com/kitbenjamin/analysisToolsLUMA/blob/master/man/plots/regressionPlot.png)
+
 Other arguments can be used to edit and save the plots. These are consistent with those in `plotTimeSeries()`
 ## plotLUMARegression
 
