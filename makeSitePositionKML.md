@@ -13,4 +13,4 @@ outDir <- 'man/siteKML' # default is current directory
 analysisToolsLUMA::makeSitePositionKML(instrumentID, layerName, DATE, outDir)
 ```
 
-See the KML file in 'man/siteKML'. When loaded into Google Earth this looks like this:
+This KML can be loaded into Google Earth.
