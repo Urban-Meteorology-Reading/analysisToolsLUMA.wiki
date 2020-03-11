@@ -1,4 +1,4 @@
-## Contribution
+## Adding functions
 The R project is located in /$MM_HOME/Programs/analysisToolsLUMA on the RACC. The easiest way to contribute to the repository is to first open Rstudio and then click File -> Open Project. Navigate to the Programs/analysisToolsLUMA directory and select analysisToolsLUMA.Rproj. 
 
 All scripts are stored in the R directory. Write your code and and store the final function you want the user to use in it's own file (e.g. plotLUMAdata.R). To export a function you must first make sure roxygen2 is imported `library(roxygen2)`. With the script for function you want to export open, press shift-ctrl-alt-r. This will add template roxygen comments that look like this:
@@ -14,3 +14,7 @@ All scripts are stored in the R directory. Write your code and and store the fin
 #' @examples
 ```
 Fill out this template and then run `roxygen2::roxygenise()`. This will export the function with the package and also generates a help file that can be accessed with `?function`. Help files are stored as Rd files in the man directory.
+
+## Github
+
+Ensure the repository saved in /$MM_HOME/Programs/analysisToolsLUMA is up to date with this github repo (and vice versa). When you open the analysisToolsLUMA.Rproj file, you will see a 'Git' tab in the window in the top left of RStudio. When you make a change to, or add, a function you must click 'commit' button in the 'Git' tab. Tick the 'Staged' box next to the change(s) you want to commit, write a commit message, and then click 'commit'. Then add the changes to the remote repository by clicking 'push'.
