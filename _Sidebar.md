@@ -1,5 +1,5 @@
 1. Contribution
-2. Current functions
+2. [Functions](https://github.com/kitbenjamin/analysisToolsLUMA/wiki/Functions)
 
     a. [getLUMAdata and plotLUMAdata](https://github.com/kitbenjamin/analysisToolsLUMA/wiki/getLUMAdata-and-plotLUMAdata)
 
