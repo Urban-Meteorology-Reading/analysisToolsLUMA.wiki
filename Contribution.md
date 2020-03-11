@@ -17,4 +17,6 @@ Fill out this template and then run `roxygen2::roxygenise()`. This will export t
 
 ## Github
 
-Ensure the repository saved in /$MM_HOME/Programs/analysisToolsLUMA is up to date with this github repo (and vice versa). When you open the analysisToolsLUMA.Rproj file, you will see a 'Git' tab in the window in the top left of RStudio. When you make a change to, or add, a function you must click 'commit' button in the 'Git' tab. Tick the 'Staged' box next to the change(s) you want to commit, write a commit message, and then click 'commit'. Then add the changes to the remote repository by clicking 'push'.
+Ensure the repository saved in /$MM_HOME/Programs/analysisToolsLUMA is up to date with this github repo (and vice versa). When you open the analysisToolsLUMA.Rproj file, you will see a 'Git' tab in the window in the top left of RStudio. When you make a change to, or add, a function you must click 'commit' button in the 'Git' tab. Tick the 'Staged' box next to the change(s) you want to commit, write a commit message, and then click 'commit'. Then add the changes to the remote repository by clicking 'push'. You will then need to enter your personal github username and password. 
+
+I'm not sure but it may be the case that you need to be an admin to push to it. If you can't push to it, ask me (kit) to make you admin.
