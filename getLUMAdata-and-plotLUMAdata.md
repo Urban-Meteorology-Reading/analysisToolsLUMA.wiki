@@ -223,7 +223,7 @@ rawMicroPlot <- analysisToolsLUMA::plotTimeSeries(rawMicroData, tickBreaks, date
 
 will give this and save it in man/plots directory. 
 
-![microlitePlot2](https://github.com/kitbenjamin/analysisToolsLUMA/blob/master/man/plots/microlitePlot2.png)
+![microlitePlot2](https://github.com/kitbenjamin/analysisToolsLUMA/blob/master/man/plots/MicrolitePlot2.png)
 
 ## plotLUMAdata
 
