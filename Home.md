@@ -4,7 +4,4 @@ Many of the functions will only work on the RACC. To open RStudio on the RACC ty
 
 The functions are designed to be as generic as possible and take as much information from the metdata site as possible.
 
-
-
-Current functions:
-* [getLUMAdata and plotLUMAdata](https://github.com/kitbenjamin/analysisToolsLUMA/wiki/getLUMAdata-and-plotLUMAdata)
+See the sidebar for information on the functions exported by this package.
