@@ -223,7 +223,7 @@ rawMicroPlot <- analysisToolsLUMA::plotTimeSeries(rawMicroData, tickBreaks, date
                                                   title, SAVEplot, SAVEname, SAVEpath, SAVEsize)
 ```
 
-will give this and save it in man/plots directory. 
+will give the plot below and save it in man/plots directory. 
 
 ![microlitePlot2](https://github.com/kitbenjamin/analysisToolsLUMA/blob/master/man/plots/MicrolitePlot2.png)
 
