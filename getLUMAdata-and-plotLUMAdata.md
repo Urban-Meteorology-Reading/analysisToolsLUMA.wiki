@@ -240,3 +240,8 @@ sep, variableColNos, timeColFormat, skipRows, tickBreaks, dateLabelFormat, title
 
 SAVEsize) 
 ```
+
+Notes
+* Doesn't deal with changes in site and fileTimeRes between startDate and endDate. It will only use the information valid at startDate.
+* Instrument can just be a serial number, or can be site, id and serial. It is faster to define site and ID.
+* For level RAW, fileTimeRes can either be defined manually or it will be obtained from the metadata system.
