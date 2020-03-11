@@ -202,6 +202,8 @@ microlitePlot1 <- plotTimeSeries(rawMicroData)
 
 Which gives you this plot:
 
+![microlitePlot1.png](https://github.com/kitbenjamin/analysisToolsLUMA/blob/master/man/plots/microlitePlot1.png)
+
 There are many other args that you can personalise and save your plot with.
 
 ```r
