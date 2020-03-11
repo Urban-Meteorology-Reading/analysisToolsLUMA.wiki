@@ -227,6 +227,8 @@ will give this and save it in man/plots directory.
 
 ## plotLUMAdata
 
-Getting and plotting the data can be done with one command, plotLUMAdata. For example, to get the plot above:
+Getting and plotting the data can be done with one command; plotLUMAdata. For example, to get the plot above:
 
- 
+ ```r
+rawMicroPlot <- analysisToolsLUMA::plotLUMAdata(instrument, level, startDate, endDate, variables, fileTimeRes = NA, sep, variableColNos, timeColFormat, skipRows, tickBreaks, dateLabelFormat, title, SAVEplot, SAVEname, SAVEpath, SAVEsize) 
+```
