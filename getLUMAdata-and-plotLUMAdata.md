@@ -204,6 +204,8 @@ Which gives you this plot:
 
 ![microlitePlot1](https://github.com/kitbenjamin/analysisToolsLUMA/blob/master/man/plots/microlitePlot1.png)
 
+### Example 5: personalise and save plot
+
 There are several other args that you can personalise and save your plot with.
 
 ```r
@@ -227,8 +229,14 @@ will give this and save it in man/plots directory.
 
 ## plotLUMAdata
 
+### Example 6: get and plot data with one command
+
 Getting and plotting the data can be done with one command; plotLUMAdata. For example, to get the plot above:
 
  ```r
-rawMicroPlot <- analysisToolsLUMA::plotLUMAdata(instrument, level, startDate, endDate, variables, fileTimeRes = NA, sep, variableColNos, timeColFormat, skipRows, tickBreaks, dateLabelFormat, title, SAVEplot, SAVEname, SAVEpath, SAVEsize) 
+rawMicroPlot <- analysisToolsLUMA::plotLUMAdata(instrument, level, startDate, endDate, variables, fileTimeRes = NA, 
+
+sep, variableColNos, timeColFormat, skipRows, tickBreaks, dateLabelFormat, title, SAVEplot, SAVEname, SAVEpath, 
+
+SAVEsize) 
 ```
