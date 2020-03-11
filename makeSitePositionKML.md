@@ -2,6 +2,8 @@ Create a KML file displaying the locations of the specified instrument.
 
 see `?makeSitePositionKML` for supplementary information.
 
+### Example 
+
 Save a KML of CL31 positions on 2020-03-11 in man/siteKML directory:
 ```r
 instrumentID <- 'CL31' # must be consistent with metadata system
