@@ -1,7 +1,7 @@
 ## Adding functions
 The R project is located in /$MM_HOME/Programs/analysisToolsLUMA on the RACC. The easiest way to contribute to the repository is to first open Rstudio and then click File -> Open Project. Navigate to the Programs/analysisToolsLUMA directory and select analysisToolsLUMA.Rproj. 
 
-All scripts are stored in the R directory. Write your code and and store the final function you want the user to use in it's own file (e.g. plotLUMAdata.R). To export a function you must first make sure roxygen2 is imported `library(roxygen2)`. With the script for function you want to export open, press shift-ctrl-alt-r. This will add template roxygen comments that look like this:
+All scripts are stored in the "R" directory. Write your code and and store the function(s) you want the user to use in it's own file (e.g. plotLUMAdata.R). To export a function you must first make sure roxygen2 is imported i.e. `library(roxygen2)`. With the script for function you want to export open, press shift-ctrl-alt-r. This will add template roxygen comments that look like this:
 
 ```
 #' Title
