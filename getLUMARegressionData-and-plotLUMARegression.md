@@ -121,3 +121,15 @@ This plot above can be generated with a single command
 ```r 
 regPlot <- analysisToolsLUMA::plotLUMARegression(instrument1, instrument2, startDate, endDate, variable, fileTimeRes)
 ```
+
+## Use on Windows with drive mapped to /storage/basic/micromet
+
+To use these functions on a Windows device with a drive mapped to /storage/basic/micromet, set `DRIVE = <mapped drive letter>`. E.g. in the case above would be:
+
+```r
+rawMicroPlot <- analysisToolsLUMA::plotLUMAdata(instrument, level, startDate, endDate, variables, fileTimeRes = NA, 
+
+sep, variableColNos, timeColFormat, skipRows, DRIVE = 'Z', tickBreaks, dateLabelFormat, title, SAVEplot, SAVEname, SAVEpath, 
+
+SAVEsize) 
+```
