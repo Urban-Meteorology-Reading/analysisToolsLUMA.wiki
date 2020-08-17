@@ -241,6 +241,18 @@ sep, variableColNos, timeColFormat, skipRows, tickBreaks, dateLabelFormat, title
 SAVEsize) 
 ```
 
+## Use on Windows with drive mapped to /storage/basic/micromet
+
+To use these functions on a Windows device with a drive mapped to /storage/basic/micromet, set `DRIVE = <mapped drive letter>`. E.g. in the case above would be:
+
+```r
+rawMicroPlot <- analysisToolsLUMA::plotLUMAdata(instrument, level, startDate, endDate, variables, fileTimeRes = NA, 
+
+sep, variableColNos, timeColFormat, skipRows, DRIVE = 'Z', tickBreaks, dateLabelFormat, title, SAVEplot, SAVEname, SAVEpath, 
+
+SAVEsize) 
+```
+
 ## Notes
 * Doesn't deal with changes in site and fileTimeRes between startDate and endDate. It will only use the information valid at startDate.
 * Instrument can just be a serial number, or can be site, id and serial. It is faster to define site and ID.
