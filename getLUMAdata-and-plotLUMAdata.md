@@ -243,7 +243,7 @@ SAVEsize)
 
 ## Use on Windows with drive mapped to /storage/basic/micromet
 
-To use these functions on a Windows device with a drive mapped to /storage/basic/micromet, set `DRIVE = <mapped drive letter>`. E.g. in the case above would be:
+To use these functions on a Windows device with a drive mapped to /storage/basic/micromet, set `DRIVE = <mapped drive letter>`. E.g. E.g. if it was mapped to the Z: drive the case above would be:
 
 ```r
 rawMicroPlot <- analysisToolsLUMA::plotLUMAdata(instrument, level, startDate, endDate, variables, fileTimeRes = NA, 
